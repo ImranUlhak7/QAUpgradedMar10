@@ -1,0 +1,6 @@
+{
+    "Message": "Error encountered while undoing pending changes. You should now reset the application.",
+    "Duration": 7,
+    "Animated": true,
+    "_Type": "Action.Type.BannerMessage"
+}

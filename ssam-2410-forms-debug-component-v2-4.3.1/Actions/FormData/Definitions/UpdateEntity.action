@@ -1,0 +1,27 @@
+{
+	"_Type": "Action.Type.ODataService.UpdateEntity",
+	"Target": {
+		"EntitySet": "Definitions",
+		"Service": "/MirataFormsCoreComponents/Services/MirataAPI.service",
+		"ReadLink": "{@odata.readLink}"
+	},
+	"Properties": {
+		"id": "#Control:id/#Value",
+		"version": "#Control:version/#Value",
+		"organizationId": "#Control:organizationId/#Value",
+		"formType": "#Control:formType/#Value",
+		"name": "#Control:name/#Value",
+		"description": "#Control:description/#Value",
+		"published": "#Control:published/#Value",
+		"status": "#Control:status/#Value",
+		"updatedBy": "#Control:updatedBy/#Value",
+		"updatedAt": "#Control:updatedAt/#Value",
+		"dependencies": "#Control:dependencies/#Value",
+		"definition": "#Control:definition/#Value"
+	},
+	"ActionResult": {
+		"_Name": "update"
+	},
+	"OnSuccess": "/MirataFormsDebugComponents/Actions/FormData/UpdateEntitySuccessMessage.action",
+	"OnFailure": "/MirataFormsDebugComponents/Actions/FormData/UpdateEntityFailureMessage.action"
+}

@@ -1,0 +1,25 @@
+{
+    "PopoverItems": [
+        {
+            "Title": "Undo All",
+            "OnPress": "/MirataFormsDemoComponents/Rules/Demo/Undo/StartUndoPendingChanges.js"
+        },
+        {
+            "Title" : "Undo + Forms Sync",
+            "OnPress": "/MirataFormsDemoComponents/Rules/Demo/Undo/StartUndoAndFormsSync.js"
+        },
+        {
+            "Title" : "Undo + SAP + Forms Sync",
+            "OnPress": "/MirataFormsDemoComponents/Rules/Demo/Undo/StartUndoAndSapSyncAndFormsSync.js"
+        },
+        {
+            "Title": "Forms Sync",
+            "OnPress" : "/MirataFormsDemoComponents/Rules/Demo/Sync/StartSyncFormsWithConfirmation.js"
+        },
+        {
+            "Title": "SAP + Forms Sync",
+            "OnPress": "/MirataFormsDemoComponents/Rules/Demo/Sync/StartSyncSapAndFormsWithConfirmation.js"
+        }
+    ],
+    "_Type": "Action.Type.PopoverMenu"
+}

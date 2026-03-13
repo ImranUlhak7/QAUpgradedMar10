@@ -1,0 +1,97 @@
+{
+	"Caption": "LogInfo Details",
+	"ActionBar": {
+		"Items": [
+			{
+				"OnPress": "/MirataFormsDebugComponents/Actions/FormData/LogInfos/NavToEdit.action",
+				"Position": "Right",
+				"SystemItem": "Edit"
+			},
+			{
+				"OnPress": "/MirataFormsDebugComponents/Rules/FormData/LogInfos/DeleteConfirmation.js",
+				"Position": "Right",
+				"SystemItem": "Trash"
+			}
+		]
+	},
+	"Controls": [
+		{
+			"Sections": [
+				{
+					"KeyAndValues": [
+						{
+							"KeyName": "id",
+							"Value": "{id}"
+						},
+						{
+							"KeyName": "message",
+							"Value": "{message}"
+						},
+						{
+							"KeyName": "eventType",
+							"Value": "{eventType}"
+						},
+						{
+							"KeyName": "statusCode",
+							"Value": "{statusCode}"
+						},
+						{
+							"KeyName": "eventTime",
+							"Value": "{eventTime}"
+						},
+						{
+							"KeyName": "data",
+							"Value": "{data}"
+						},
+						{
+							"KeyName": "stack",
+							"Value": "{stack}"
+						},
+						{
+							"KeyName": "userId",
+							"Value": "{userId}"
+						},
+						{
+							"KeyName": "@sap.isLocal",
+							"Value": "{@sap.isLocal}"
+						},
+						{
+							"KeyName": "@sap.hasPendingChanges",
+							"Value": "{@sap.hasPendingChanges}"
+						},
+						{
+							"KeyName": "@odata.type",
+							"Value": "{@odata.type}"
+						},
+						{
+							"KeyName": "@odata.id",
+							"Value": "{@odata.id}"
+						},
+						{
+							"KeyName": "@odata.readLink",
+							"Value": "{@odata.readLink}"
+						},
+						{
+							"KeyName": "@odata.editLink",
+							"Value": "{@odata.editLink}"
+						},
+						{
+							"KeyName": "@odata.etag",
+							"Value": "{@odata.etag}"
+						}
+					],
+					"Layout": {
+						"NumberOfColumns": 2
+					},
+					"MaxItemCount": 1,
+					"_Name": "SectionKeyValue0",
+					"_Type": "Section.Type.KeyValue"
+				}
+			],
+			"_Type": "Control.Type.SectionedTable",
+			"_Name": "SectionedTable"
+		}
+	],
+	"_Type": "Page",
+	"_Name": "LogInfos_Detail"
+}

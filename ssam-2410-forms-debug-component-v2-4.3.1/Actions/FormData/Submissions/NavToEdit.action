@@ -1,0 +1,6 @@
+{
+	"ModalPageFullscreen": false,
+	"ModalPage": true,
+	"PageToOpen": "/MirataFormsDebugComponents/Pages/FormData/Submissions/Edit.page",
+	"_Type": "Action.Type.Navigation"
+}

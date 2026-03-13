@@ -1,0 +1,10 @@
+{
+	"Application": "/home/user/projects/PTEN-Mirata-SSAM Upgrade V2/SAPAssetManager/Application.app",
+	"Target": "Mobile Services",
+	"OtherApps": [
+		{
+			"Application": "/home/user/projects/PTEN-Mirata-SSAM Upgrade V2/SAPAssetManager/Application.app",
+			"Target": "Mobile Services"
+		}
+	]
+}

@@ -1,0 +1,7 @@
+{
+    "Message": "Undo pending changes in progress...",
+    "CompletionMessage": "Undo pending changes + Forms sync completed",
+    "CompletionTimeout": 3,
+    "OnSuccess": "/MirataFormsDemoComponents/Rules/Demo/Undo/UndoPendingChangesAndFormsSync.js",
+    "_Type": "Action.Type.ProgressBanner"
+}

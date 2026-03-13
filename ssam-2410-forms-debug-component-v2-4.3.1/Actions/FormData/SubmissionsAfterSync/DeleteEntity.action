@@ -1,0 +1,13 @@
+{
+	"Target": {
+		"EntitySet": "SubmissionsAfterSync",
+		"Service": "/MirataFormsCoreComponents/Services/MirataAPI.service",
+		"ReadLink": "{@odata.readLink}"
+	},
+	"OnSuccess": "/MirataFormsDebugComponents/Actions/FormData/DeleteEntitySuccessMessage.action",
+	"OnFailure": "/MirataFormsDebugComponents/Actions/FormData/DeleteEntityFailureMessage.action",
+	"ActionResult": {
+		"_Name": "delete"
+	},
+	"_Type": "Action.Type.ODataService.DeleteEntity"
+}

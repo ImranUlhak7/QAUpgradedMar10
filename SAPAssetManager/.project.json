@@ -1,0 +1,23 @@
+{
+	"Onboarding": {
+		"Schema": "sapmobilesvcs",
+		"TimeZone": "UTC",
+		"URL": ""
+	},
+	"CF": {
+		"Target": "https://api.cf.us10-001.hana.ondemand.com",
+		"Organization": "802d99ef-296e-4d43-8ec7-91a53729fc8b",
+		"Space": "f01f69b0-7964-46d7-b6a9-52b0706cf13a"
+	},
+	"MobileService": {
+		"Type": "standard",
+		"AdminAPI": "https://mobile-service-cockpit-api.cfapps.us10.hana.ondemand.com/cockpit/v1/org/802d99ef-296e-4d43-8ec7-91a53729fc8b/space/f01f69b0-7964-46d7-b6a9-52b0706cf13a",
+		"AppId": "com.patterson.q01.ssam.2410.test",
+		"Destination": []
+	},
+	"Build": {
+		"SourceMap": true,
+		"TSTarget": "es6",
+		"WMF": true
+	}
+}

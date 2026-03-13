@@ -1,0 +1,79 @@
+{
+	"Caption": "Demo Options",
+	"ActionBar": {
+		"Items": [
+			{
+				"Position": "Right",
+				"Caption": "$(L,close)",
+				"SystemItem": "/SAPAssetManager/Rules/UserPreferences/UserProfileCloseIcon.js",
+				"OnPress": "/SAPAssetManager/Actions/Page/CancelPage.action"
+			}
+		]
+	},
+	"Controls": [
+		{
+			"Sections": [
+				{
+					"SimplePropertyCells": [{
+						"SimplePropertyCell": {
+							"AccessoryType": "disclosureIndicator",
+							"KeyName": "Demo Sync Menu",
+							"OnPress": "/MirataFormsDemoComponents/Actions/Demo/Navigation/NavToSyncOptionsPage.action"
+						}
+					}],
+					"Layout": {
+						"NumberOfColumns": 1,
+						"MinimumInteritemSpacing": "$(PLT,66,0)"
+					},
+					"_Type": "Section.Type.SimplePropertyCollection"
+				},
+				{
+					"SimplePropertyCells": [{
+						"SimplePropertyCell": {
+							"AccessoryType": "disclosureIndicator",
+							"KeyName": "Logging Menu",
+							"OnPress": "/MirataFormsDemoComponents/Actions/Demo/Navigation/NavToLoggingOptionsPage.action"
+						}
+					}],
+					"Layout": {
+						"NumberOfColumns": 1,
+						"MinimumInteritemSpacing": "$(PLT,66,0)"
+					},
+					"_Type": "Section.Type.SimplePropertyCollection"
+				},
+				{
+					"SimplePropertyCells": [{
+						"SimplePropertyCell": {
+							"AccessoryType": "disclosureIndicator",
+							"KeyName": "Inspect Mirata Data",
+							"OnPress": "/MirataFormsDebugComponents/Actions/FormData/NavToMainPage.action"
+						}
+					}],
+					"Layout": {
+						"NumberOfColumns": 1,
+						"MinimumInteritemSpacing": "$(PLT,66,0)"
+					},
+					"_Type": "Section.Type.SimplePropertyCollection"
+				},
+				{
+					"SimplePropertyCells": [{
+						"SimplePropertyCell": {
+							"AccessoryType": "disclosureIndicator",
+							"KeyName": "Test direct UX form display",
+							"OnPress": "/MirataFormsDebugComponents/Rules/Test/NavToDirectUxFormNonModal.js"
+						}
+					}],
+					"Layout": {
+						"NumberOfColumns": 1,
+						"MinimumInteritemSpacing": "$(PLT,66,0)"
+					},
+					"_Type": "Section.Type.SimplePropertyCollection"
+				}
+			],
+			"_Name": "SectionedTable",
+			"_Type": "Control.Type.SectionedTable"
+		}
+	],
+	"_Name": "DemoOptions",
+	"_Type": "Page"
+}

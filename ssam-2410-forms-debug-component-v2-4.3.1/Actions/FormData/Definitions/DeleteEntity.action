@@ -1,0 +1,13 @@
+{
+	"_Type": "Action.Type.ODataService.DeleteEntity",
+	"Target": {
+		"EntitySet": "Definitions",
+		"Service": "/MirataFormsCoreComponents/Services/MirataAPI.service",
+		"ReadLink": "{@odata.readLink}"
+	},
+	"ActionResult": {
+		"_Name": "delete"
+	},
+	"OnSuccess": "/MirataFormsDebugComponents/Actions/FormData/DeleteEntitySuccessMessage.action",
+	"OnFailure": "/MirataFormsDebugComponents/Actions/FormData/DeleteEntityFailureMessage.action"
+}

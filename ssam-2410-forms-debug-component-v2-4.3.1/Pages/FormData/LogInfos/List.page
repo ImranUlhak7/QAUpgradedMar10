@@ -1,0 +1,46 @@
+{
+	"Caption": "LogInfos List",
+	"Controls": [
+		{
+			"Sections": [
+				{
+					"Header": {
+						"UseTopPadding": false
+					},
+					"ObjectCell": {
+						"AccessoryType": "disclosureIndicator",
+						"Description": "",
+						"DetailImage": "",
+						"DetailImageIsCircular": false,
+						"Icons": [],
+						"OnPress": "/MirataFormsDebugComponents/Actions/FormData/LogInfos/NavToDetail.action",
+						"StatusImage": "",
+						"Title": "{id}",
+						"Footnote": "{eventType}",
+						"PreserveIconStackSpacing": false,
+						"StatusText": "{eventTime}",
+						"Subhead": "{message}",
+						"SubstatusText": ""
+					},
+					"Search": {
+						"Enabled": true,
+						"Placeholder": "Item Search",
+						"BarcodeScanner": true,
+						"Delay": 500,
+						"MinimumCharacterThreshold": 3
+					},
+					"Target": {
+						"EntitySet": "LogInfos",
+						"Service": "/MirataFormsCoreComponents/Services/MirataAPI.service",
+						"QueryOptions": "$orderby=eventTime asc"
+					},
+					"_Type": "Section.Type.ObjectTable"
+				}
+			],
+			"_Type": "Control.Type.SectionedTable",
+			"_Name": "SectionedTable"
+		}
+	],
+	"_Type": "Page",
+	"_Name": "LogInfos_List"
+}

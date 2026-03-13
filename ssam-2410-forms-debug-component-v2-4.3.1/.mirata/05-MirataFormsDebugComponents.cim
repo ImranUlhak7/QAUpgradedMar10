@@ -1,0 +1,10 @@
+{
+	"ApplicationName": "MirataFormsDebugComponents",
+	"ProjectName": "forms-ssam-debug-metadata",
+	"IntegrationPoints": [
+		{
+			"Source": "/MirataFormsDebugComponents/Pages/DemoOptions/DemoOptions.page",
+			"Target": "/MirataFormsDemoComponents/Pages/Demo/DemoOptions/DemoOptions.page"
+		}
+	]
+}

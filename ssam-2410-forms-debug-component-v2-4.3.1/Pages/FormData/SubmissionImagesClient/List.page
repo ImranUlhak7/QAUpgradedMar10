@@ -1,0 +1,44 @@
+{
+	"Caption": "SubmissionImagesClient List",
+	"Controls": [
+		{
+			"Sections": [
+				{
+					"Header": {
+						"UseTopPadding": false
+					},
+					"ObjectCell": {
+						"AccessoryType": "disclosureIndicator",
+						"Description": "",
+						"DetailImage": "",
+						"DetailImageIsCircular": false,
+						"Icons": [],
+						"OnPress": "/MirataFormsDebugComponents/Actions/FormData/SubmissionImagesClient/NavToDetail.action",
+						"StatusImage": "",
+						"Title": "{submissionId}",
+						"Footnote": "{contentType}",
+						"PreserveIconStackSpacing": false,
+						"Subhead": "{imageId}"
+					},
+					"Search": {
+						"Enabled": true,
+						"Placeholder": "Item Search",
+						"BarcodeScanner": true,
+						"Delay": 500,
+						"MinimumCharacterThreshold": 3
+					},
+					"Target": {
+						"EntitySet": "SubmissionImagesClient",
+						"Service": "/MirataFormsCoreComponents/Services/MirataAPI.service",
+						"QueryOptions": "$orderby=submissionId asc,imageId asc"
+					},
+					"_Type": "Section.Type.ObjectTable"
+				}
+			],
+			"_Type": "Control.Type.SectionedTable",
+			"_Name": "SectionedTable"
+		}
+	],
+	"_Type": "Page",
+	"_Name": "SubmissionImagesClient_List"
+}

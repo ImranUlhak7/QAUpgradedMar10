@@ -1,0 +1,168 @@
+{
+	"Caption": "Edit Submission",
+	"ActionBar": {
+		"Items": [
+			{
+				"Position": "Right",
+				"SystemItem": "Save",
+				"OnPress": "/MirataFormsDebugComponents/Actions/FormData/SubmissionsAfterSync/UpdateEntity.action"
+			}
+		]
+	},
+	"Controls": [
+		{
+			"Sections": [
+				{
+					"Caption": "",
+					"Controls": [
+						{
+							"Caption": "id",
+							"_Name": "id",
+							"Value": "{id}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						},
+						{
+							"Caption": "version",
+							"_Name": "version",
+							"Value": "{version}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						},
+						{
+							"Caption": "parentId",
+							"_Name": "parentId",
+							"Value": "{parentId}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						},
+						{
+							"Caption": "baseVersion",
+							"_Name": "baseVersion",
+							"Value": "{baseVersion}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						},
+						{
+							"Caption": "organizationId",
+							"_Name": "organizationId",
+							"Value": "{organizationId}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						},
+						{
+							"Caption": "definitionId",
+							"_Name": "definitionId",
+							"Value": "{definitionId}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						},
+						{
+							"Caption": "definitionVersion",
+							"_Name": "definitionVersion",
+							"Value": "{definitionVersion}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						},
+						{
+							"Caption": "formType",
+							"_Name": "formType",
+							"Value": "{formType}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						},
+						{
+							"Caption": "assignedBy",
+							"_Name": "assignedBy",
+							"Value": "{assignedBy}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						},
+						{
+							"Mode": "Date",
+							"_Name": "assignedAt",
+							"Value": "{assignedAt}",
+							"Caption": "assignedAt",
+							"_Type": "Control.Type.FormCell.DatePicker"
+						},
+						{
+							"Caption": "assignedTo",
+							"_Name": "assignedTo",
+							"Value": "{assignedTo}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						},
+						{
+							"Caption": "createdBy",
+							"_Name": "createdBy",
+							"Value": "{createdBy}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						},
+						{
+							"Mode": "Date",
+							"_Name": "createdAt",
+							"Value": "{createdAt}",
+							"Caption": "createdAt",
+							"_Type": "Control.Type.FormCell.DatePicker"
+						},
+						{
+							"Caption": "status",
+							"_Name": "status",
+							"Value": "{status}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						},
+						{
+							"Caption": "headerInfo",
+							"_Name": "headerInfo",
+							"Value": "{headerInfo}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						},
+						{
+							"Caption": "responseData",
+							"_Name": "responseData",
+							"Value": "{responseData}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						},
+						{
+							"Caption": "backendUpdateList",
+							"_Name": "backendUpdateList",
+							"Value": "{backendUpdateList}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						},
+						{
+							"Caption": "transitionLogEntry",
+							"_Name": "transitionLogEntry",
+							"Value": "{transitionLogEntry}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						},
+						{
+							"Caption": "submittedBy",
+							"_Name": "submittedBy",
+							"Value": "{submittedBy}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						},
+						{
+							"Mode": "Date",
+							"_Name": "submittedAt",
+							"Value": "{submittedAt}",
+							"Caption": "submittedAt",
+							"_Type": "Control.Type.FormCell.DatePicker"
+						},
+						{
+							"Caption": "dependencies",
+							"_Name": "dependencies",
+							"Value": "{dependencies}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						},
+						{
+							"Caption": "formToFormInfo",
+							"_Name": "formToFormInfo",
+							"Value": "{formToFormInfo}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						},
+						{
+							"Caption": "submission",
+							"_Name": "submission",
+							"Value": "{submission}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						}
+					]
+				}
+			],
+			"_Name": "PageOneFormCell",
+			"_Type": "Control.Type.FormCellContainer"
+		}
+	],
+	"_Type": "Page",
+	"_Name": "SubmissionsAfterSync_Edit"
+}

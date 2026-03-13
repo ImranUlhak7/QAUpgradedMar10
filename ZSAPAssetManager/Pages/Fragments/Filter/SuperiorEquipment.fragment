@@ -1,0 +1,29 @@
+{
+    "_Name": "SuperiorEquipmentFilter",
+    "_Type": "Control.Type.FormCell.ListPicker",
+    "AllowMultipleSelection": true,
+    "IsPickerDismissedOnSelection": true,
+    "AllowDefaultValueIfOneItem": true,
+    "IsSearchCancelledAfterSelection": true,
+    "Search": {
+        "Enabled": true,
+        "Delay": 500,
+        "MinimumCharacterThreshold": 3,
+        "Placeholder": "$(L,search)",
+        "BarcodeScanner": true
+    },
+    "Caption": "SuperiorEquipm",
+    "PlaceHolder": "",
+    "Value": "{SuperiorEquipment}",
+    "PickerItems": {
+        "DisplayValue": "{SuperiorEquipment}",
+        "ReturnValue": "{SuperiorEquipment}",
+        "Target": {
+            "EntitySet": "ZSuperiorEquipments",
+            "Service": "/SAPAssetManager/Services/AssetManager.service",
+            "QueryOptions": "$orderby=SuperiorEquipment"
+        }
+    },
+    "FilterProperty": "SuperiorEquip",
+    "OnValueChange": "/SAPAssetManager/Rules/Filter/RedrawFilterToolbar.js"
+}

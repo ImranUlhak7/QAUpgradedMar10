@@ -1,0 +1,40 @@
+{
+	"_Type": "Action.Type.ODataService.UpdateEntity",
+	"Target": {
+		"EntitySet": "Submissions",
+		"Service": "/MirataFormsCoreComponents/Services/MirataAPI.service",
+		"ReadLink": "{@odata.readLink}"
+	},
+	"Properties":  {
+		"id": "#Control:id/#Value",
+		"version": "#Control:version/#Value",
+		"parentId": "#Control:parentId/#Value",
+		"baseVersion": "#Control:baseVersion/#Value",
+		"organizationId": "#Control:organizationId/#Value",
+		"definitionId": "#Control:definitionId/#Value",
+		"definitionVersion": "#Control:definitionVersion/#Value",
+		"formType": "#Control:formType/#Value",
+		"assignedTo": "#Control:assignedTo/#Value",
+		"assignedBy": "#Control:assignedBy/#Value",
+		"assignedAt": "#Control:assignedAt/#Value",
+		"submittedBy": "#Control:submittedBy/#Value",
+		"submittedAt": "#Control:submittedAt/#Value",
+		"createdBy": "#Control:createdBy/#Value",
+		"createdAt": "#Control:createdAt/#Value",
+		"status": "#Control:status/#Value",
+		"headerInfo": "#Control:headerInfo/#Value",
+		"responseData": "#Control:responseData/#Value",
+		"backendUpdateList": "#Control:backendUpdateList/#Value",
+		"transitionLogEntry": "#Control:transitionLogEntry/#Value",
+		"dependencies": "#Control:dependencies/#Value",
+		"images": "#Control:images/#Value",
+		"formToFormInfo": "#Control:formToFormInfo/#Value",
+		"submission": "#Control:submission/#Value"
+	},
+	"UpdateLinks": [],
+	"ActionResult": {
+		"_Name": "update"
+	},
+	"OnSuccess": "/MirataFormsDebugComponents/Actions/FormData/UpdateEntitySuccessMessage.action",
+	"OnFailure": "/MirataFormsDebugComponents/Actions/FormData/UpdateEntityFailureMessage.action"
+}

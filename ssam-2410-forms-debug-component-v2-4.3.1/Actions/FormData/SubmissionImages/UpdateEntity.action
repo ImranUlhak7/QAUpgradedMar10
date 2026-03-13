@@ -1,0 +1,20 @@
+{
+	"_Type": "Action.Type.ODataService.UpdateEntity",
+	"Target": {
+		"EntitySet": "SubmissionImages",
+		"Service": "/MirataFormsCoreComponents/Services/MirataAPI.service",
+		"ReadLink": "{@odata.readLink}"
+	},
+	"Properties":  {
+		"submissionId": "#Control:submissionId/#Value",
+		"imageId": "#Control:imageId/#Value",
+		"contentType": "#Control:contentType/#Value",
+		"encoding": "#Control:encoding/#Value"
+	},
+	"UpdateLinks": [],
+	"ActionResult": {
+		"_Name": "update"
+	},
+	"OnSuccess": "/MirataFormsDebugComponents/Actions/FormData/UpdateEntitySuccessMessage.action",
+	"OnFailure": "/MirataFormsDebugComponents/Actions/FormData/UpdateEntityFailureMessage.action"
+}

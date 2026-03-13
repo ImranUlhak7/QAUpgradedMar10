@@ -1,0 +1,29 @@
+{
+    "_Name": "ModelNumberFilter",
+    "_Type": "Control.Type.FormCell.ListPicker",
+    "AllowMultipleSelection": true,
+    "IsPickerDismissedOnSelection": true,
+    "AllowDefaultValueIfOneItem": true,
+    "IsSearchCancelledAfterSelection": true,
+    "Search": {
+        "Enabled": true,
+        "Delay": 500,
+        "MinimumCharacterThreshold": 3,
+        "Placeholder": "$(L,search)",
+        "BarcodeScanner": true
+    },
+    "Caption": "ModelNumber",
+    "PlaceHolder": "",
+    "Value": "{ModelNum}",
+    "PickerItems": {
+        "DisplayValue": "{ModelNum}",
+        "ReturnValue": "{ModelNum}",
+        "Target": {
+            "EntitySet": "ZEquipmentModelNumbers",
+            "Service": "/SAPAssetManager/Services/AssetManager.service",
+            "QueryOptions": "$orderby=ModelNum"
+        }
+    },
+    "FilterProperty": "ModelNum",
+    "OnValueChange": "/SAPAssetManager/Rules/Filter/RedrawFilterToolbar.js"
+}

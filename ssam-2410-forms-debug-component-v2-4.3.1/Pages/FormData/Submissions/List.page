@@ -1,0 +1,46 @@
+{
+	"Caption": "Submissions List",
+	"Controls": [
+		{
+			"Sections": [
+				{
+					"Header": {
+						"UseTopPadding": false
+					},
+					"ObjectCell": {
+						"AccessoryType": "disclosureIndicator",
+						"Description": "",
+						"DetailImage": "",
+						"DetailImageIsCircular": false,
+						"Icons": [],
+						"OnPress": "/MirataFormsDebugComponents/Actions/FormData/Submissions/NavToDetail.action",
+						"StatusImage": "",
+						"Title": "{id}",
+						"Footnote": "{status}",
+						"PreserveIconStackSpacing": false,
+						"StatusText": "{version}",
+						"Subhead": "{definitionId}",
+						"SubstatusText": "{definitionVersion}"
+					},
+					"Search": {
+						"Enabled": true,
+						"Placeholder": "Item Search",
+						"BarcodeScanner": true,
+						"Delay": 500,
+						"MinimumCharacterThreshold": 3
+					},
+					"Target": {
+						"EntitySet": "Submissions",
+						"Service": "/MirataFormsCoreComponents/Services/MirataAPI.service",
+						"QueryOptions": "$orderby=id asc,version asc"
+					},
+					"_Type": "Section.Type.ObjectTable"
+				}
+			],
+			"_Type": "Control.Type.SectionedTable",
+			"_Name": "SectionedTable"
+		}
+	],
+	"_Type": "Page",
+	"_Name": "Submissions_List"
+}

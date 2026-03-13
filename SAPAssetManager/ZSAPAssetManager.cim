@@ -1,0 +1,79 @@
+{
+	"ProjectName": "ZSAPAssetManager",
+	"ApplicationName": "ZSAPAssetManager",
+	"ComponentVersion": "1",
+	"IntegrationPoints": [
+		{
+			"Source": "/ZSAPAssetManager/Pages/ZOverview.page",
+			"Target": "/SAPAssetManager/Pages/Overview.page"
+		},
+		{
+			"Source": "/ZSAPAssetManager/Pages/SideMenuDrawer.page",
+			"Target": "/SAPAssetManager/Pages/SideMenuDrawer.page"
+		},
+		{
+			"Source": "/ZSAPAssetManager/Rules/OverviewPage/MyWorkSection/MyWorkSectionQueryOption.js",
+			"Target": "/SAPAssetManager/Rules/OverviewPage/MyWorkSection/MyWorkSectionQueryOption.js"
+		},
+		{
+			"Source": "/ZSAPAssetManager/Pages/Equipment/ZEquipmentFilter.page",
+			"Target": "/SAPAssetManager/Pages/Equipment/EquipmentFilter.page"
+		},
+		{
+			"Source": "/ZSAPAssetManager/Rules/Equipment/ZEquipmentListFilterResults.js",
+			"Target": "/SAPAssetManager/Rules/Equipment/EquipmentListFilterResults.js"
+		},
+		{
+			"Source": "/ZSAPAssetManager/Rules/QAB/ZEquipmentFunctionalLocationQABSettings.js",
+			"Target": "/SAPAssetManager/Rules/QAB/EquipmentFunctionalLocationQABSettings.js"
+		},
+		{
+			"Source": "/ZSAPAssetManager/Rules/OnlineSearch/WorkOrders/ZAccessoryButtonIcon.js",
+			"Target": "/SAPAssetManager/Rules/OnlineSearch/WorkOrders/AccessoryButtonIcon.js"
+		},
+		{
+			"Source": "/ZSAPAssetManager/i18n/i18n.properties",
+			"Target": "/SAPAssetManager/i18n/i18n.properties"
+		},
+		{
+			"Source": "/ZSAPAssetManager/i18n/i18n_en.properties",
+			"Target": "/SAPAssetManager/i18n/i18n_en.properties"
+		},
+		{
+			"Source": "/ZSAPAssetManager/Rules/OnlineSearch/Download/ZAssignToUser.js",
+			"Target": "/SAPAssetManager/Rules/OnlineSearch/Download/AssignToUser.js"
+		},
+		{
+			"Source": "/ZSAPAssetManager/Rules/OverviewPage/OverviewQABSettings.js",
+			"Target": "/SAPAssetManager/Rules/OverviewPage/OverviewQABSettings.js"
+		},
+		{
+			"Source": "/ZSAPAssetManager/Pages/OnlineSearch/ZOnlineSearchCriteria.page",
+			"Target": "/SAPAssetManager/Pages/OnlineSearch/OnlineSearchCriteria.page"
+		},
+		{
+			"Source": "/ZSAPAssetManager/Rules/OnlineSearch/SearchCriteria/ZEquipFuncLocListFilterResults.js",
+			"Target": "/SAPAssetManager/Rules/OnlineSearch/SearchCriteria/EquipFuncLocListFilterResults.js"
+		},
+		{
+			"Source": "/ZSAPAssetManager/Pages/OnlineSearch/OnlineSearchCriteriaWorkOrders.page",
+			"Target": "/SAPAssetManager/Pages/OnlineSearch/OnlineSearchCriteriaWorkOrders.page"
+		},
+		{
+			"Source": "/ZSAPAssetManager/Rules/OverviewPage/KPI/InProgressCount.js",
+			"Target": "/SAPAssetManager/Rules/OverviewPage/KPI/InProgressCount.js"
+		},
+		{
+			"Source": "/ZSAPAssetManager/Rules/OverviewPage/KPI/OpenCount.js",
+			"Target": "/SAPAssetManager/Rules/OverviewPage/KPI/OpenCount.js"
+		},
+		{
+			"Source": "/ZSAPAssetManager/Rules/OverviewPage/KPI/CompletedCount.js",
+			"Target": "/SAPAssetManager/Rules/OverviewPage/KPI/CompletedCount.js"
+		},
+		{
+			"Source": "/ZSAPAssetManager/Rules/OnlineSearch/SearchCriteria/WorkOrdersListFilterResults.js",
+			"Target": "/SAPAssetManager/Rules/OnlineSearch/SearchCriteria/WorkOrdersListFilterResults.js"
+		}
+	]
+}

@@ -1,0 +1,6 @@
+{
+    "Position": "Right",
+    "Icon": "sap-icon://edit",
+    "OnPress": "/SAPAssetManager/Rules/Inventory/Item/SetItemEdit.js",
+    "Visible": "/SAPAssetManager/Rules/Inventory/Item/SetItemEditVisible.js"
+}

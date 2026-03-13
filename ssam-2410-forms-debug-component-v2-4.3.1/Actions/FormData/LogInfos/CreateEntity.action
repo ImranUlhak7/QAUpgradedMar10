@@ -1,0 +1,23 @@
+{
+	"CreateLinks": [],
+	"OnFailure": "/MirataFormsDebugComponents/Actions/FormData/CreateEntityFailureMessage.action",
+	"OnSuccess": "/MirataFormsDebugComponents/Actions/FormData/CreateEntitySuccessMessage.action",
+	"Properties": {
+		"id": "#Control:id/#Value",
+		"eventType": "#Control:eventType/#Value",
+		"message": "#Control:message/#Value",
+		"statusCode": "#Control:statusCode/#Value",
+		"eventTime": "#Control:eventTime/#Value",
+		"data": "#Control:data/#Value",
+		"stack": "#Control:stack/#Value",
+		"userId": "#Control:userId/#Value"
+	},
+	"Target": {
+		"EntitySet": "LogInfos",
+		"Service": "/MirataFormsCoreComponents/Services/MirataAPI.service"
+	},
+	"ActionResult": {
+		"_Name": "create"
+	},
+	"_Type": "Action.Type.ODataService.CreateEntity"
+}

@@ -1,0 +1,140 @@
+{
+	"Caption": "Test \"Direct UX Form\"",
+	"ActionBar": {
+		"Items": [
+			{
+				"Position": "Right",
+				"Caption": "Test",
+				"OnPress": "/MirataFormsDebugComponents/Rules/Test/TestDirectUxForm.js"
+			}
+		]
+	},
+	"Controls": [
+		{
+			"Sections": [
+				{
+					"_Type": "Section.Type.FormCell",
+					"_Name": "InstructionsSection",
+					"Controls": [
+						{
+							"_Type": "Control.Type.FormCell.Note",
+							"_Name": "Instructions",
+							"IsEditable": false,
+							"Value": "This page allows you to test the \"Direct UX Form\" display feature by providing a UX Key (from the \"SSAM UX Configuration\" data table) and the input parameters required (if any) by the associated \"Evaluation\" Integration Action.\n\nParameter Name rules:\n• Must start with a letter\n• Can only contain letters, digits, underscores, and dashes\n• Quotes are optional but don't bypass validation\n\nParameter Value examples:\n• Strings: hello or \"hello\" or 'hello' (with or without quotes)\n• Numbers: 123 or 45.67 (no quotes)\n• Booleans: true or false (no quotes)\n• Null: null (no quotes)\n• Undefined: undefined (no quotes) or leave blank\n• Objects: {\"key\": \"value\", \"num\": 123}\n• Arrays: [1, 2, 3] or [\"a\", \"b\", \"c\"]\n\nNote: if you want leading zeros for a number, or you need a numeric value to be a string, you must wrap it in quotes, e.g.: \"0010\".",
+							"IsAutoResizing": true
+						}
+					]
+				},
+				{
+					"_Type": "Section.Type.FormCell",
+					"_Name": "UxKeySection",
+					"Controls": [
+						{
+							"Caption": "UX Key",
+							"_Name": "uxKey",
+							"Value": "Work Order",
+							"PlaceHolder": "Enter the SSAM UX Configuration key",
+							"_Type": "Control.Type.FormCell.SimpleProperty",
+							"KeyboardType": "Default"
+						}
+					]
+				},
+				{
+					"_Type": "Section.Type.FormCell",
+					"_Name": "InputParametersSection",
+					"Caption": "Input Parameters",
+					"Separators": {
+						"HeaderSeparator": true,
+						"ControlSeparator": false
+					},
+					"Controls": [
+						{
+							"Caption": "Parameter 1 - Name",
+							"_Name": "inputName1",
+							"Value": "work-order-id",
+							"PlaceHolder": "Enter input parameter name",
+							"_Type": "Control.Type.FormCell.SimpleProperty",
+							"KeyboardType": "Default"
+						},
+						{
+							"Caption": "Parameter 1 - Value",
+							"_Name": "inputValue1",
+							"Value": "",
+							"PlaceHolder": "Enter input parameter value",
+							"_Type": "Control.Type.FormCell.SimpleProperty",
+							"KeyboardType": "Default"
+						},
+						{
+							"Caption": "Parameter 2 - Name",
+							"_Name": "inputName2",
+							"Value": "operation-id",
+							"PlaceHolder": "Enter input parameter name",
+							"_Type": "Control.Type.FormCell.SimpleProperty",
+							"KeyboardType": "Default"
+						},
+						{
+							"Caption": "Parameter 2 - Value",
+							"_Name": "inputValue2",
+							"Value": "",
+							"PlaceHolder": "Enter input parameter value",
+							"_Type": "Control.Type.FormCell.SimpleProperty",
+							"KeyboardType": "Default"
+						},
+						{
+							"Caption": "Parameter 3 - Name",
+							"_Name": "inputName3",
+							"Value": "",
+							"PlaceHolder": "Enter input parameter name",
+							"_Type": "Control.Type.FormCell.SimpleProperty",
+							"KeyboardType": "Default"
+						},
+						{
+							"Caption": "Parameter 3 - Value",
+							"_Name": "inputValue3",
+							"Value": "",
+							"PlaceHolder": "Enter input parameter value",
+							"_Type": "Control.Type.FormCell.SimpleProperty",
+							"KeyboardType": "Default"
+						},
+						{
+							"Caption": "Parameter 4 - Name",
+							"_Name": "inputName4",
+							"Value": "",
+							"PlaceHolder": "Enter input parameter name",
+							"_Type": "Control.Type.FormCell.SimpleProperty",
+							"KeyboardType": "Default"
+						},
+						{
+							"Caption": "Parameter 4 - Value",
+							"_Name": "inputValue4",
+							"Value": "",
+							"PlaceHolder": "Enter input parameter value",
+							"_Type": "Control.Type.FormCell.SimpleProperty",
+							"KeyboardType": "Default"
+						},
+						{
+							"Caption": "Parameter 5 - Name",
+							"_Name": "inputName5",
+							"Value": "",
+							"PlaceHolder": "Enter input parameter name",
+							"_Type": "Control.Type.FormCell.SimpleProperty",
+							"KeyboardType": "Default"
+						},
+						{
+							"Caption": "Parameter 5 - Value",
+							"_Name": "inputValue5",
+							"Value": "",
+							"PlaceHolder": "Enter input parameter value",
+							"_Type": "Control.Type.FormCell.SimpleProperty",
+							"KeyboardType": "Default"
+						}
+					]
+				}
+			],
+			"_Name": "FormCellContainer",
+			"_Type": "Control.Type.FormCellContainer"
+		}
+	],
+	"_Type": "Page",
+	"_Name": "DirectUxForm"
+}

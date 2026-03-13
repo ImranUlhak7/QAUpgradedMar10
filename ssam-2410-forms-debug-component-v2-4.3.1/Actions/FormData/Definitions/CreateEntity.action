@@ -1,0 +1,27 @@
+{
+	"_Type": "Action.Type.ODataService.CreateEntity",
+	"Target": {
+		"EntitySet": "Definitions",
+		"Service": "/MirataFormsCoreComponents/Services/MirataAPI.service"
+	},
+	"Properties": {
+		"id": "#Control:id/#Value",
+		"version": "#Control:version/#Value",
+		"organizationId": "#Control:organizationId/#Value",
+		"formType": "#Control:formType/#Value",
+		"name": "#Control:name/#Value",
+		"description": "#Control:description/#Value",
+		"published": "#Control:published/#Value",
+		"status": "#Control:status/#Value",
+		"updatedBy": "#Control:updatedBy/#Value",
+		"updatedAt": "#Control:updatedAt/#Value",
+		"dependencies": "#Control:dependencies/#Value",
+		"definition": "#Control:definition/#Value"
+	},
+	"CreateLinks": [],
+	"ActionResult": {
+		"_Name": "create"
+	},
+	"OnSuccess": "/MirataFormsDebugComponents/Actions/FormData/CreateEntitySuccessMessage.action",
+	"OnFailure": "/MirataFormsDebugComponents/Actions/FormData/CreateEntityFailureMessage.action"
+}

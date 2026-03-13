@@ -1,0 +1,5 @@
+{
+  "_Type": "Action.Type.Logger.Upload",
+  "OnSuccess": "/MirataFormsDemoComponents/Rules/Demo/LoggingOptions/UploadLogFileSuccess.js",
+  "OnFailure": "/MirataFormsDemoComponents/Rules/Demo/LoggingOptions/UploadLogFileFailure.js"
+}

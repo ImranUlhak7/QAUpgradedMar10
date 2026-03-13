@@ -1,0 +1,15 @@
+[
+    {
+        "Position": "Right",
+        "Icon": "sap-icon://edit",
+        "Caption": "$(L,edit)",
+        "Visible": "/SAPAssetManager/Rules/ServiceOrders/ServiceItems/EditSericeItemEnabled.js",
+        "OnPress": "/SAPAssetManager/Rules/ServiceItems/CreateUpdate/EditSericeItemNav.js"
+    },
+    {
+        "Position": "Right",
+        "Icon": "sap-icon://add",
+        "Caption": "$(L,add)",
+        "OnPress": "/SAPAssetManager/Actions/ServiceOrders/Item/CreateItemPopover.action"
+    }
+]

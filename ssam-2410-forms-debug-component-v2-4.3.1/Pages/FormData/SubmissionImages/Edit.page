@@ -1,0 +1,51 @@
+{
+	"Caption": "Edit SubmissionImage",
+	"ActionBar": {
+		"Items": [
+			{
+				"Position": "Right",
+				"SystemItem": "Save",
+				"OnPress": "/MirataFormsDebugComponents/Actions/FormData/SubmissionImages/UpdateEntity.action"
+			}
+		]
+	},
+	"Controls": [
+		{
+			"Sections": [
+				{
+					"Caption": "",
+					"Controls": [
+						{
+							"Caption": "submissionId",
+							"_Name": "submissionId",
+							"Value": "{submissionId}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						},
+						{
+							"Caption": "imageId",
+							"_Name": "imageId",
+							"Value": "{imageId}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						},
+						{
+							"Caption": "contentType",
+							"_Name": "contentType",
+							"Value": "{contentType}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						},
+						{
+							"Caption": "encoding",
+							"_Name": "encoding",
+							"Value": "{encoding}",
+							"_Type": "Control.Type.FormCell.SimpleProperty"
+						}
+					]
+				}
+			],
+			"_Name": "PageOneFormCell",
+			"_Type": "Control.Type.FormCellContainer"
+		}
+	],
+	"_Type": "Page",
+	"_Name": "SubmissionImages_Edit"
+}

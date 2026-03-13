@@ -1,0 +1,2 @@
+Pass:
+Generated bundle file /home/user/projects/PTEN-Mirata-SSAM Upgrade V2/SAPAssetManager/.build/SAPAssetManager/.build/uploadBundle.zip

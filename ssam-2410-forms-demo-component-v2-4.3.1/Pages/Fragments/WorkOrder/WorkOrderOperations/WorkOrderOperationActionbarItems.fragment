@@ -1,0 +1,32 @@
+[
+    {
+        "Position": "Right",
+        "_Name": "MirataSync",
+        "Caption": "Mirata-only Sync",
+        "Icon": "/SAPAssetManager/Rules/Sync/SyncIcon.js",
+        "OnPress": "/MirataFormsDemoComponents/Rules/Demo/Sync/StartSyncForms.js"
+    },
+    {
+        "Position": "Right",
+        "_Name": "Mirata",
+        "Icon": "$(PLT,/MirataFormsCoreComponents/Images/mirata.png,/MirataFormsCoreComponents/Images/mirata.android.png)",
+		"OnPress": "/MirataFormsDemoComponents/Rules/Demo/Navigation/FormsExtensionPageNavFromWorkOrderOperationDetailsPageWithDemoData.js",
+        "Visible": "/MirataFormsIntegrationComponents/Rules/WorkOrders/Operations/EnableMirataToolbarIcon.js"
+    },
+    {
+        "Position": "Right",
+        "_Name": "Edit",
+        "SystemItem": "Edit",
+        "Caption": "$(L,edit)",
+        "Visible": "/MirataFormsIntegrationComponents/Rules/WorkOrders/Operations/EnableWorkOrderOperationEdit.js",
+        "OnPress": "/SAPAssetManager/Rules/WorkOrders/Operations/WorkOrderOperationUpdateNav.js"
+    },
+    {
+        "Position": "Right",
+        "_Name": "Add",
+        "SystemItem": "Add",
+        "Caption": "$(L,add)",
+        "OnPress": "/SAPAssetManager/Actions/WorkOrders/Operations/WorkOrderOperationDetailsPopover.action",
+        "Visible": "/SAPAssetManager/Rules/WorkOrders/Operations/WorkOrderOperationPopoverIsVisible.js"
+    }
+]

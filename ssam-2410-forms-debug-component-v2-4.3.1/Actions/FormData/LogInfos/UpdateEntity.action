@@ -1,0 +1,24 @@
+{
+	"_Type": "Action.Type.ODataService.UpdateEntity",
+	"Target": {
+		"EntitySet": "LogInfos",
+		"Service": "/MirataFormsCoreComponents/Services/MirataAPI.service",
+		"ReadLink": "{@odata.readLink}"
+	},
+	"Properties":  {
+		"id": "#Control:id/#Value",
+		"eventType": "#Control:eventType/#Value",
+		"message": "#Control:message/#Value",
+		"statusCode": "#Control:statusCode/#Value",
+		"eventTime": "#Control:eventTime/#Value",
+		"data": "#Control:data/#Value",
+		"stack": "#Control:stack/#Value",
+		"userId": "#Control:userId/#Value"
+	},
+	"UpdateLinks": [],
+	"ActionResult": {
+		"_Name": "update"
+	},
+	"OnSuccess": "/MirataFormsDebugComponents/Actions/FormData/UpdateEntitySuccessMessage.action",
+	"OnFailure": "/MirataFormsDebugComponents/Actions/FormData/UpdateEntityFailureMessage.action"
+}

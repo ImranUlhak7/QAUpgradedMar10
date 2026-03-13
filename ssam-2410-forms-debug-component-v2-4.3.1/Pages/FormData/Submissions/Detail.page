@@ -1,0 +1,165 @@
+{
+	"Caption": "Submissions Details",
+	"ActionBar": {
+		"Items": [
+			{
+				"OnPress": "/MirataFormsDebugComponents/Actions/FormData/Submissions/NavToEdit.action",
+				"Position": "Right",
+				"SystemItem": "Edit"
+			},
+			{
+				"OnPress": "/MirataFormsDebugComponents/Rules/FormData/Submissions/DeleteConfirmation.js",
+				"Position": "Right",
+				"SystemItem": "Trash"
+			}
+		]
+	},
+	"Controls": [
+		{
+			"Sections": [
+				{
+					"KeyAndValues": [
+						{
+							"KeyName": "id",
+							"Value": "{id}"
+						},
+						{
+							"KeyName": "version",
+							"Value": "{version}"
+						},
+						{
+							"KeyName": "parentId",
+							"Value": "{parentId}"
+						},
+						{
+							"KeyName": "baseVersion",
+							"Value": "{baseVersion}"
+						},
+						{
+							"KeyName": "organizationId",
+							"Value": "{organizationId}"
+						},
+						{
+							"KeyName": "definitionId",
+							"Value": "{definitionId}"
+						},
+						{
+							"KeyName": "definitionVersion",
+							"Value": "{definitionVersion}"
+						},
+						{
+							"KeyName": "formType",
+							"Value": "{formType}"
+						},
+						{
+							"KeyName": "assignedBy",
+							"Value": "{assignedBy}"
+						},
+						{
+							"KeyName": "assignedAt",
+							"Value": "{assignedAt}"
+						},
+						{
+							"KeyName": "assignedTo",
+							"Value": "{assignedTo}"
+						},
+						{
+							"KeyName": "createdBy",
+							"Value": "{createdBy}"
+						},
+						{
+							"KeyName": "createdAt",
+							"Value": "{createdAt}"
+						},
+						{
+							"KeyName": "status",
+							"Value": "{status}"
+						},
+						{
+							"KeyName": "headerInfo",
+							"Value": "{headerInfo}"
+						},
+						{
+							"KeyName": "responseData",
+							"Value": "{responseData}"
+						},
+						{
+							"KeyName": "backendUpdateList",
+							"Value": "{backendUpdateList}"
+						},
+						{
+							"KeyName": "transitionLogEntry",
+							"Value": "{transitionLogEntry}"
+						},
+						{
+							"KeyName": "submittedBy",
+							"Value": "{submittedBy}"
+						},
+						{
+							"KeyName": "submittedAt",
+							"Value": "{submittedAt}"
+						},
+						{
+							"KeyName": "dependencies (count)",
+							"Value": "/MirataFormsDebugComponents/Rules/FormData/Submissions/GetDependenciesCount.js"
+						},
+						{
+							"KeyName": "dependencies",
+							"Value": "{dependencies}"
+						},
+						{
+							"KeyName": "images (count)",
+							"Value": "/MirataFormsDebugComponents/Rules/FormData/Submissions/GetImagesCount.js"
+						},
+						{
+							"KeyName": "formToFormInfo",
+							"Value": "{formToFormInfo}"
+						},
+						{
+							"KeyName": "submission",
+							"Value": "{submission}"
+						},
+						{
+							"KeyName": "@sap.isLocal",
+							"Value": "{@sap.isLocal}"
+						},
+						{
+							"KeyName": "@sap.hasPendingChanges",
+							"Value": "{@sap.hasPendingChanges}"
+						},
+						{
+							"KeyName": "@odata.type",
+							"Value": "{@odata.type}"
+						},
+						{
+							"KeyName": "@odata.id",
+							"Value": "{@odata.id}"
+						},
+						{
+							"KeyName": "@odata.readLink",
+							"Value": "{@odata.readLink}"
+						},
+						{
+							"KeyName": "@odata.editLink",
+							"Value": "{@odata.editLink}"
+						},
+						{
+							"KeyName": "@odata.etag",
+							"Value": "{@odata.etag}"
+						}
+					],
+					"Layout": {
+						"NumberOfColumns": 2
+					},
+					"MaxItemCount": 1,
+					"_Name": "SectionKeyValue0",
+					"_Type": "Section.Type.KeyValue"
+				}
+			],
+			"_Type": "Control.Type.SectionedTable",
+			"_Name": "SectionedTable"
+		}
+	],
+	"_Type": "Page",
+	"_Name": "Submissions_Detail"
+}

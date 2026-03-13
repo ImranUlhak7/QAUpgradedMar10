@@ -1,0 +1,82 @@
+{
+	"ApplicationName": "MirataFormsDemoComponents",
+	"ProjectName": "ssam-2410-forms-demo-component-v2-4.3.1",
+	"IntegrationPoints": [
+			{
+				"Source": "/MirataFormsDemoComponents/Pages/Fragments/WorkOrder/WorkOrderOperations/WorkOrderOperationActionbarItems.fragment",
+				"Target": "/SAPAssetManager/Pages/Fragments/WorkOrder/WorkOrderOperations/WorkOrderOperationActionbarItems.fragment"
+			},
+			{
+				"Source": "/MirataFormsDemoComponents/Pages/Demo/OverviewClassic.page",
+				"Target": "/SAPAssetManager/Pages/OverviewClassic.page"
+			},
+			{
+				"Source": "/MirataFormsDemoComponents/Pages/Demo/Overview.page",
+				"Target": "/SAPAssetManager/Pages/Overview.page"
+			},
+			{
+				"Source": "/MirataFormsDemoComponents/Pages/Demo/Equipment/EquipmentListView.page",
+				"Target": "/SAPAssetManager/Pages/Equipment/EquipmentListView.page"
+			},
+			{
+				"Source": "/MirataFormsDemoComponents/Pages/Demo/FunctionalLocation/FunctionalLocationListView.page",
+				"Target": "/SAPAssetManager/Pages/FunctionalLocation/FunctionalLocationListView.page"
+			},
+			{
+				"Source": "/MirataFormsDemoComponents/Pages/Demo/Notifications/NotificationsListView.page",
+				"Target": "/SAPAssetManager/Pages/Notifications/NotificationsListView.page"
+			},
+			{
+				"Source": "/MirataFormsDemoComponents/Pages/Demo/TimeSheets/TimeSheetEntriesListView.page",
+				"Target": "/SAPAssetManager/Pages/TimeSheets/TimeSheetEntriesListView.page"
+			},
+			{
+				"Source": "/MirataFormsDemoComponents/Pages/Demo/WorkOrders/Operations/WorkOrderOperationsListView.page",
+				"Target": "/SAPAssetManager/Pages/WorkOrders/Operations/WorkOrderOperationsListView.page"
+			},
+			{
+				"Source": "/MirataFormsDemoComponents/Pages/Demo/WorkOrders/SubOperation/SubOperationsListView.page",
+				"Target": "/SAPAssetManager/Pages/WorkOrders/SubOperation/SubOperationsListView.page"
+			},
+			{
+				"Source": "/MirataFormsDemoComponents/Pages/Demo/WorkOrders/WorkOrdersListView.page",
+				"Target": "/SAPAssetManager/Pages/WorkOrders/WorkOrdersListView.page"
+			},
+			{
+				"Source": "/MirataFormsDemoComponents/Rules/Demo/Common/InitializeGlobalStates.js",
+				"Target": "/SAPAssetManager/Rules/Common/InitializeGlobalStates.js"
+			},
+			{
+				"Source": "/MirataFormsDemoComponents/Rules/Demo/WorkOrders/MobileStatus/WorkOrderMobileStatusLibrary.js",
+				"Target": "/SAPAssetManager/Rules/WorkOrders/MobileStatus/WorkOrderMobileStatusLibrary.js"
+			},
+			{
+				"Source": "/MirataFormsDemoComponents/Rules/Demo/OverviewPage/MyWorkSection/MyWorkSectionQueryOption.js",
+				"Target": "/SAPAssetManager/Rules/OverviewPage/MyWorkSection/MyWorkSectionQueryOption.js"
+			},
+			{
+				"Source": "/MirataFormsDemoComponents/Rules/Operations/MobileStatus/OperationCompleteStatus.js",
+				"Target": "/SAPAssetManager/Rules/Operations/MobileStatus/OperationCompleteStatus.js"
+			},
+			{
+				"Source": "/MirataFormsDemoComponents/Rules/Operations/MobileStatus/OperationConfirmStatus.js",
+				"Target": "/SAPAssetManager/Rules/Operations/MobileStatus/OperationConfirmStatus.js"
+			},
+			{
+				"Source": "/MirataFormsDemoComponents/Rules/Operations/MobileStatus/OperationMobileStatusLibrary.js",
+				"Target": "/SAPAssetManager/Rules/Operations/MobileStatus/OperationMobileStatusLibrary.js"
+			},
+			{
+				"Source": "/MirataFormsDemoComponents/Rules/ProfileSettings/UserProfileSettingsNav.js",
+				"Target": "/SAPAssetManager/Rules/ProfileSettings/UserProfileSettingsNav.js"
+			},
+			{
+				"Source": "/MirataFormsDemoComponents/i18n/i18n.properties",
+				"Target": "/SAPAssetManager/i18n/i18n.properties"
+			},
+			{
+				"Source": "/MirataFormsDemoComponents/i18n/i18n_en.properties",
+				"Target": "/SAPAssetManager/i18n/i18n_en.properties"
+			}
+	]
+}

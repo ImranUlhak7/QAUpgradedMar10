@@ -1,0 +1,28 @@
+{
+	"Caption": "Mirata Forms",
+	"Controls": [
+		{
+			"Class": "FormsExtensionClass",
+			"Control": "FormExtensionControl",
+			"ExtensionProperties": {
+				"ClosePageAction": "/SAPAssetManager/Actions/Page/ClosePage.action",
+				"ContextData": "#Property:ContextData",
+				"FormDeleteEntityAction": "/MirataFormsCoreComponents/Actions/Forms/FormDeleteEntity.action",
+				"FormImageDataAction": "/MirataFormsCoreComponents/Actions/Forms/GetFormImageData.action",
+				"FormSave": "/MirataFormsCoreComponents/Rules/Forms/SubmissionCreateUpdate.js",
+				"FormSaveConfirm": "/MirataFormsCoreComponents/Actions/Forms/FormSaveConfirm.action",
+				"FormService": "/MirataFormsCoreComponents/Services/MirataAPI.service",
+				"FormSubmissionImageDataAction": "/MirataFormsCoreComponents/Actions/Forms/GetSubmissionImageData.action",
+				"FormSubmissionQueryOptions": "#Property:FormSubmissionQueryOptions",
+				"UxEvaluationId": "#Property:UxEvaluationId",
+				"UxEvaluationData": "#Property:UxEvaluationData"
+			},
+			"Module": "FormsExtensionModule",
+			"_Name": "FormExtensionControl",
+			"_Type": "Control.Type.Extension"
+		}
+	],
+	"_Name": "FormsExtensionUxControlPage",
+	"_Type": "Page",
+	"OnReturning": "/MirataFormsCoreComponents/Rules/Navigation/ClosePage.js"
+}
